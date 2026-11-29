@@ -17,7 +17,17 @@ public class EsempiBase {
         else return 0;
     }
 
-    public static int sum_positives(int[] a, int size) {
+    public static int sum_positives(int i, int n) {
+        int sum = 0;
+        while (i <= n) {
+            if (i > 0)
+                sum += i;
+            i++;
+        }
+        return sum;
+    }
+
+    public static int sum_positives_array(int[] a, int size) {
         int i = 0;
         int sum = 0;
         while (i < size) {
@@ -28,7 +38,7 @@ public class EsempiBase {
         return sum;
     }
 
-    public static int sum_positives_2(int[] a, int size, int x) {
+    public static int sum_positives_array_2(int[] a, int size, int x) {
         int i = 0;
         int sum = 0;
         while (i < size && a[i] < x) {

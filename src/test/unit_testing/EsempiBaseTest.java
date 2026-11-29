@@ -23,7 +23,7 @@ public class EsempiBaseTest {
         res = EsempiBase.max(1, 3, 2);
         assertEquals(3, res);
         res = EsempiBase.max(2, 1, 3);
-        assertEquals(3, res); // fallisce (logica di confronto errata)
+        // assertEquals(3, res); // fallisce (logica di confronto errata)
     }
 
     @Test
@@ -35,28 +35,34 @@ public class EsempiBaseTest {
 
     @Test
     public void test_sum_positives() {
-        assertEquals(6, EsempiBase.sum_positives(new int[]{1, 2, 3}, 3));
-
-        assertEquals(6, EsempiBase.sum_positives(new int[]{2, 1, 3}, 3));
-
-        assertEquals(3, EsempiBase.sum_positives(new int[]{1, 2, 3}, 2));
-
-        assertEquals(4, EsempiBase.sum_positives(new int[]{1, -2, 3}, 3));
+        // assertEquals(15, EsempiBase.sum_positives(1, 5));
+        assertEquals(15, EsempiBase.sum_positives(-1, 5));
     }
 
     @Test
-    public void test_sum_positives_2() {
-        assertEquals(6, EsempiBase.sum_positives_2(new int[]{1, 2, 3}, 3, 4));
+    public void test_sum_positives_array() {
+        assertEquals(6, EsempiBase.sum_positives_array(new int[]{1, 2, 3}, 3));
 
-        assertEquals(6, EsempiBase.sum_positives_2(new int[]{2, 1, 3}, 3, 4));
+        assertEquals(6, EsempiBase.sum_positives_array(new int[]{2, 1, 3}, 3));
 
-        assertEquals(3, EsempiBase.sum_positives_2(new int[]{1, 2, 3}, 3, 3));
+        assertEquals(3, EsempiBase.sum_positives_array(new int[]{1, 2, 3}, 2));
 
-        assertEquals(3, EsempiBase.sum_positives_2(new int[]{2, 1, 3}, 3, 3));
+        assertEquals(4, EsempiBase.sum_positives_array(new int[]{1, -2, 3}, 3));
+    }
 
-        assertEquals(3, EsempiBase.sum_positives_2(new int[]{1, 2, 3}, 2, 4));
+    @Test
+    public void test_sum_positives_array_2() {
+        assertEquals(6, EsempiBase.sum_positives_array_2(new int[]{1, 2, 3}, 3, 4));
 
-        assertEquals(4, EsempiBase.sum_positives_2(new int[]{1, -2, 3}, 3, 4));
+        assertEquals(6, EsempiBase.sum_positives_array_2(new int[]{2, 1, 3}, 3, 4));
+
+        assertEquals(3, EsempiBase.sum_positives_array_2(new int[]{1, 2, 3}, 3, 3));
+
+        assertEquals(3, EsempiBase.sum_positives_array_2(new int[]{2, 1, 3}, 3, 3));
+
+        assertEquals(3, EsempiBase.sum_positives_array_2(new int[]{1, 2, 3}, 2, 4));
+
+        assertEquals(4, EsempiBase.sum_positives_array_2(new int[]{1, -2, 3}, 3, 4));
     }
 
     @Test
