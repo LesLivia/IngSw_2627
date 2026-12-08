@@ -5,6 +5,7 @@ import concorrente.pattern_concorrenti.data_race.ThreadDecrementaVisual;
 import concorrente.pattern_concorrenti.data_race.ThreadIncrementaVisual;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.RepeatedTest;
+import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 

@@ -41,7 +41,7 @@ public class MainVisualizzazioniSerie {
             System.out.println("!!! Rotto con: " + N + "thread in parallelo");
             System.out.println("!!! Visualizzazioni: " + serieTest.getVisualizzazioni());
         } else
-            System.out.println("Classe Serie thread-safe");
+            System.out.println("Classe Serie (probabilmente) thread-safe");
 
     }
 }
